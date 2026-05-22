@@ -1,4 +1,4 @@
-# 🧭 LongMemEval Retriever Noise Bias
+# Qwen3 Retriever Noise Bias
 
 This repository contains the code used in our study on **Prompt-Sensitive Noise Intrusion in Qwen3 Embeddings for Conversational Retrieval**. We systematically investigate how structured dialogue-style noise (greetings, system messages, templates, etc.) can intrude into top-ranked results, and how **lightweight query prompting** mitigates this effect.
 
