@@ -58,18 +58,6 @@ End-to-end convenience wrapper:
 DATA_FILE=/path/to/longmemeval_s.json GPU_A=0 GPU_B=1 bash scripts/reproduce_main_results.sh
 ```
 
-## Noise Injection Summary
-
-For each LongMemEval query-specific corpus `C_q`, each sampled noise string is inserted as an independent retrievable document with id `NOISE_{question_id}_{i}`. Following the paper, `eta` is the target final-corpus noise concentration, `eta = |D_noise| / (|D_orig| + |D_noise|)`. The number of injected noise documents is:
-
-```text
-n_q = max(1, round(eta * |C_q| / (1 - eta)))
-```
-
-The main setting uses `eta=0.05`, where `eta = |D_noise| / (|D_orig| + |D_noise|)`, `noise_strategy=random`, and `noise_seed=42`. Noise strings are sampled without replacement within a query when the pool is large enough; otherwise they are sampled with replacement. The same template can be reused across different queries because each query corpus is constructed independently.
-
-Injected noise documents are treated as irrelevant by construction. See `docs/noise_injection.md` for the exact protocol and overlap sanity checks.
-
 ## Data Policy
 
 - `data/noise/llm_template.json` contains the synthetic template pool.
@@ -77,13 +65,3 @@ Injected noise documents are treated as irrelevant by construction. See `docs/no
 - The LMSYS-derived text file is not required to be committed; regenerate it with `scripts/build_lmsys_short_noise.sh` if the source dataset is available.
 - LongMemEval-S is large and may have its own distribution terms; this repository expects it as an external input.
 
-## Repository Layout
-
-```text
-configs/      Human-readable experiment configs.
-data/         Small noise assets and metadata; external datasets are not bundled.
-docs/         Method notes for noise injection, LMSYS sampling, and reproduction.
-scripts/      Stable command-line entry points.
-src/          Retrieval, noise construction, analysis, and plotting code.
-outputs/      Generated logs, tables, figures, and diagnostics.
-```
