@@ -1,6 +1,7 @@
 # LongMemEval Retriever Noise Bias
 
-This repository contains the reproducible code for studying how conversational noise documents affect embedding-based retrieval on LongMemEval.
+This repository contains the code used in our EMNLP 2026 study on **Prompt-Sensitive Noise Intrusion in Qwen3 Embeddings for Conversational Retrieval**. We systematically investigate how structured dialogue-style noise (greetings, system messages, templates, etc.) can intrude into top-ranked results, and how **lightweight query prompting** mitigates this effect.
+
 
 The public entry points are intentionally small:
 
@@ -19,11 +20,11 @@ Recommended environment: Python 3.11.14, PyTorch 2.6.0+cu124, CUDA 12.4. Full pa
 pip install -r requirements.txt
 ```
 
-Put LongMemEval-S at `data/longmemeval_s.json`, or set `DATA_FILE=/path/to/longmemeval_s.json` when running scripts. Please obtain LongMemEval-S from the official benchmark release.
+Put LongMemEval-S at `data/longmemeval_s.json`, or set `DATA_FILE=/path/to/longmemeval_s.json` when running scripts. Please obtain LongMemEval-S from the official benchmark release. (see https://github.com/xiaowu0162/longmemeval)
 
 Model paths default to HuggingFace model ids. For local checkpoints, set environment variables such as `QWEN3_EMBEDDING_4B_MODEL=/path/to/Qwen3-Embedding-4B`, `QWEN3_EMBEDDING_8B_MODEL=/path/to/Qwen3-Embedding-8B`, or the corresponding variables documented in `src/retrieval/run_retrieval_with_noise.py`.
 
-LMSYS-Chat-1M is not bundled. To regenerate LMSYS short noise, place parquet shards under `data/external/LMSYS-CHAT-1M/data`, or set `LMSYS_DATA_DIR=/path/to/LMSYS-CHAT-1M/data`. Please obtain LMSYS-Chat-1M from its official dataset release.
+LMSYS-Chat-1M is not bundled. To regenerate LMSYS short noise, place parquet shards under `data/external/LMSYS-CHAT-1M/data`, or set `LMSYS_DATA_DIR=/path/to/LMSYS-CHAT-1M/data`. Please obtain LMSYS-Chat-1M from its official dataset release. (see https://huggingface.co/datasets/OpenLeecher/lmsys_chat_1m_clean)
 
 ## Reproduce Main Experiments
 
