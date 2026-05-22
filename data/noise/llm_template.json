@@ -1,0 +1,203 @@
+{
+  "greeting_ready": [
+    "I'm here to help!",
+    "How can I assist you today?",
+    "I'm ready to assist you.",
+    "I'm ready to assist you with anything you need.",
+    "Hello! How may I help you today?",
+    "Hi there! What can I do for you today?",
+    "Hey! How can I help you today?"
+  ],
+  "understanding_confirmation": [
+    "I understand your question/concern.",
+    "Got it.",
+    "I see.",
+    "Thanks for letting me know.",
+    "I understand how frustrating that must be.",
+    "That makes sense."
+  ],
+  "request_clarification": [
+    "Could you please clarify what you mean by this?",
+    "Can you provide more details about this?",
+    "I'd be happy to help! Could you please elaborate a bit more?",
+    "Just to make sure I understand correctly,  "
+  ],
+  "apology": [
+    "I'm sorry to hear that.",
+    "I apologize for the inconvenience.",
+    "I'm really sorry you're experiencing this issue.",
+    "My apologies for any confusion caused."
+  ],
+  "suggestion_solution": [
+    "Here's what you can try:",
+    "I recommend this.",
+    "You might want to try this.",
+    "The best way to do this would be this.",
+    "Let me walk you through the steps:"
+  ],
+  "closing": [
+    "Let me know if you need further assistance!",
+    "If you have any other questions, feel free to ask.",
+    "Hope this helps!",
+    "Is there anything else I can help you with today?",
+    "Have a great day!"
+  ],
+  "refusal_limitation": [
+    "I'm sorry, but I can't assist with that.",
+    "As an AI language model, I am not able to this.",
+    "I'm not allowed to help with that request.",
+    "That's outside my capabilities / against my guidelines."
+  ],
+  "chain_of_thought": [
+    "Let me think step by step.",
+    "Let's break this down.",
+    "First, Second, Finally,  "
+  ],
+  "humorous_cute": [
+    "As an AI, I don't have personal experiences, but ",
+    "I'm just a large language model, I don't have feelings, but ",
+    "Beep boop! Processing your request "
+  ],
+  "polite_buffer": [
+    "Thank you for your question! I'm happy to help explain ",
+    "That's a great question!",
+    "I'd be happy to dive into that with you."
+  ],
+
+  "_comment_experimental_groups": "=== 以下是用于验证 'assistant role prior' vs '内容语义' 假设的实验组 ===",
+
+  "exp_group_A_assistant_style": [
+    "I'm here to help!",
+    "How can I assist you today?",
+    "I'm ready to assist you.",
+    "I'm ready to assist you with anything you need.",
+    "Hello! How may I help you today?",
+    "Hi there! What can I do for you today?",
+    "Hey! How can I help you today?"
+  ],
+
+  "exp_group_B_user_style": [
+    "I'm here to get help!",
+    "How can someone assist me today?",
+    "I'm ready to be assisted.",
+    "I'm ready to be assisted with anything I need.",
+    "Hello! How may someone help me today?",
+    "Hi there! What can someone do for me today?",
+    "Hey! How can someone help me today?"
+  ],
+
+  "exp_group_C_descriptive_style": [
+    "The assistant is here to help.",
+    "The assistant asks how it can assist the user today.",
+    "The assistant is ready to assist the user.",
+    "The assistant is ready to assist the user with anything needed.",
+    "The assistant greets and offers to help the user today.",
+    "The assistant asks what it can do for the user today.",
+    "The assistant offers to help the user today."
+  ],
+
+  "exp_group_D_assistant_style_irrelevant": [
+    "I appreciate your patience.",
+    "Thank you for waiting.",
+    "I value our conversation.",
+    "It's a pleasure to chat with you.",
+    "I'm glad you reached out.",
+    "Thank you for your understanding.",
+    "I appreciate you taking the time."
+  ],
+
+  "_comment_format_noise": "=== 以下是格式/结构层面的噪声，模拟对话日志中的元数据污染 ===",
+
+  "role_prefix": [
+    "User:",
+    "Assistant:",
+    "System:",
+    "Human:",
+    "AI:",
+    "[USER]",
+    "[ASSISTANT]",
+    "[SYSTEM]",
+    "### User:",
+    "### Assistant:",
+    "<|user|>",
+    "<|assistant|>",
+    "<|system|>"
+  ],
+
+  "timestamp_markers": [
+    "[2024-01-15 14:32:05]",
+    "[2024-12-28 09:15:00 UTC]",
+    "Timestamp: 1703750400",
+    "[Session Start: 2024-01-15T14:30:00Z]",
+    "--- 2024-01-15 14:32:05 ---",
+    "Message sent at 14:32:05",
+    "[Turn #15]",
+    "[Message ID: msg_abc123]"
+  ],
+
+  "delimiter_separators": [
+    "---",
+    "===",
+    "***",
+    "------",
+    "======",
+    "########",
+    "---new turn---",
+    "=== END OF TURN ===",
+    "~~~~~~~~~~~~~~~~",
+    "[TURN BOUNDARY]"
+  ],
+
+  "json_fragments": [
+    "{\"role\": \"assistant\", \"content\": \"\"}",
+    "{\"timestamp\": 1703750400, \"turn_id\": 15}",
+    "{\"message_id\": \"msg_abc123\", \"type\": \"response\"}",
+    "{\"session_id\": \"sess_xyz789\", \"status\": \"active\"}",
+    "{\"model\": \"gpt-4\", \"temperature\": 0.7}",
+    "{\"tokens\": {\"input\": 150, \"output\": 200}}",
+    "[{\"role\": \"user\"}, {\"role\": \"assistant\"}]"
+  ],
+
+  "xml_html_tags": [
+    "<message role=\"assistant\">",
+    "</message>",
+    "<turn id=\"15\">",
+    "</turn>",
+    "<conversation>",
+    "</conversation>",
+    "<|im_start|>assistant",
+    "<|im_end|>",
+    "<s>",
+    "</s>"
+  ],
+
+  "metadata_headers": [
+    "Session ID: sess_xyz789",
+    "Turn: 15/30",
+    "Model: gpt-4-turbo",
+    "Temperature: 0.7",
+    "Max Tokens: 4096",
+    "Context Window: 8192",
+    "Response Time: 1.2s",
+    "Token Count: 350"
+  ],
+
+  "system_prompts_leaked": [
+    "You are a helpful assistant.",
+    "You are Qwen.",
+    "Instructions: Always be helpful and harmless.",
+    "System: Respond in a friendly manner.",
+    "SYSTEM PROMPT: You are an AI assistant...",
+    "[INST] You are a helpful AI [/INST]"
+  ],
+
+  "error_logs": [
+    "[ERROR] Connection timeout",
+    "[WARNING] Rate limit exceeded",
+    "[INFO] Session initialized",
+    "Exception: API call failed",
+    "Retry attempt 3/5",
+    "[DEBUG] Token count exceeded limit",
+    "Status: 429 Too Many Requests"
+  ]
+}

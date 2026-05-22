@@ -1,0 +1,6 @@
+noise_template_file: data/noise/lmsys_english_short_noise.json
+noise_categories:
+  - lmsys_assistant_short_random
+noise_ratio: 0.05
+noise_strategy: random
+noise_injection_mode: ratio

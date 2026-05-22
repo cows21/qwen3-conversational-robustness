@@ -1,0 +1,5 @@
+retriever: flat-qwen3-4b
+granularity: session
+use_query_prompt: false
+output_mode: lite
+noise_seed: 42

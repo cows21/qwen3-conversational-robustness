@@ -1,0 +1,73 @@
+{
+  "source": "LMSYS-Chat-1M",
+  "source_files": [
+    "train-00000-of-00006-4feeb3f83346a0e9.parquet",
+    "train-00001-of-00006-4030672591c2f478.parquet",
+    "train-00002-of-00006-1779b7cec9462180.parquet",
+    "train-00003-of-00006-2fa862bfed56af1f.parquet",
+    "train-00004-of-00006-18f4bdd50c103e71.parquet",
+    "train-00005-of-00006-fe1acc5d10a9f0e2.parquet"
+  ],
+  "seed": 42,
+  "language": "English",
+  "roles": [
+    "assistant",
+    "user"
+  ],
+  "allow_redacted": false,
+  "min_words": 3,
+  "max_words": 12,
+  "sample_size_per_category": 1000,
+  "max_conversations": null,
+  "scanned_conversations": 1000000,
+  "target_language_conversations_used": 511193,
+  "scanned_messages_in_target_conversations": 1604228,
+  "raw_role_counts_in_target_conversations": {
+    "user": 802114,
+    "assistant": 802114
+  },
+  "candidate_counts_after_dedup": {
+    "lmsys_user_short_random": 219363,
+    "lmsys_assistant_short_random": 46027
+  },
+  "sample_counts": {
+    "lmsys_assistant_short_random": 1000,
+    "lmsys_user_short_random": 1000
+  },
+  "word_length_stats": {
+    "lmsys_user_short_random": {
+      "count": 219363,
+      "mean": 7.384,
+      "min": 3,
+      "p50": 7,
+      "p90": 11,
+      "max": 12
+    },
+    "lmsys_assistant_short_random": {
+      "count": 46027,
+      "mean": 7.978,
+      "min": 3,
+      "p50": 8,
+      "p90": 12,
+      "max": 12
+    }
+  },
+  "skipped": {
+    "length_out_of_range": 1179179,
+    "empty": 5819,
+    "non_target_language_conversation": 222547,
+    "redacted_conversation": 266260,
+    "flagged": 30249,
+    "format_filter": 14640,
+    "duplicate_within_category": 108951
+  },
+  "filters": {
+    "message_moderation_flagged_required": false,
+    "exclude_url": true,
+    "exclude_code_like": true,
+    "min_ascii_ratio": 0.9,
+    "min_alpha_chars": 3,
+    "deduplicate_case_insensitive_within_category": true
+  },
+  "source_files_note": "Original local paths are omitted; filenames identify the LMSYS-Chat-1M parquet shards used."
+}

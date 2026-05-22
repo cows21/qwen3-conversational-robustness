@@ -1,0 +1,8 @@
+metrics:
+  - ndcg_any@5
+  - recall_any@5
+  - recall_all@5
+  - noise_in_top@5
+  - noise_highest_rank@5
+layout: 1x4
+label_for_noise_highest_rank: First-Noise Rank

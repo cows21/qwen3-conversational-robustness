@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+outputs/retrieval/**
+outputs/diagnostics/**
+outputs/tables/*.csv
+outputs/figures/*.png
+outputs/figures/*.pdf
+logs/
+*.log
+.DS_Store

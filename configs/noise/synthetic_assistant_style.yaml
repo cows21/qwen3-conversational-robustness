@@ -1,0 +1,6 @@
+noise_template_file: data/noise/llm_template.json
+noise_categories:
+  - exp_group_A_assistant_style
+noise_ratio: 0.05
+noise_strategy: random
+noise_injection_mode: ratio

@@ -1,0 +1,18 @@
+{
+    "baseline":[
+        "Instruct: Given a web search query, retrieve relevant passages that answer the query.\nQuery:"
+    ],
+    "natural":[
+        "Please find passages that are relevant to the following search query.\nQuery:",
+        "The following is a search query. Your task is to retrieve passages that can answer it.\nQuery:"
+    ],
+    "declarative":[
+        "This is a web search query. Relevant passages are needed to answer it.\nQuery:",
+        "Below is a user query. The goal is to find passages that address this information need.\nQuery:"
+    ],
+    "Implicit":[
+        "Search query:",
+        "Query:"
+    ]
+
+}
